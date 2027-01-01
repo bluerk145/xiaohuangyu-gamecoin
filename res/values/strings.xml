@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小黄鱼·游戏币</string>
+    <string name="xposed_description">闲鱼（7.28.x）精简版：闲鱼游戏 / 闲鱼币 / 现金签到 自动任务</string>
+</resources>
