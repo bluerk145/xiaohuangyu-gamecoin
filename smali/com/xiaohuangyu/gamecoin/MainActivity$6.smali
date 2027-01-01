@@ -99,7 +99,7 @@
     :cond_1
     iget v0, p1, Lcom/xiaohuangyu/gamecoin/UpdateChecker$Info;->code:I
 
-    const/16 v1, 0x121
+    const/16 v1, 0x122
 
     if-le v0, v1, :cond_2
 
@@ -114,7 +114,7 @@
     :cond_2
     iget-object p1, p0, Lcom/xiaohuangyu/gamecoin/MainActivity$6;->this$0:Lcom/xiaohuangyu/gamecoin/MainActivity;
 
-    const-string v0, "\u5df2\u662f\u6700\u65b0\u7248\u672c\uff08270101.1\uff09"
+    const-string v0, "\u5df2\u662f\u6700\u65b0\u7248\u672c\uff08270101.2\uff09"
 
     invoke-static {p1, v0, p2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
 

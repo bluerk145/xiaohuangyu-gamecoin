@@ -1620,7 +1620,7 @@
     invoke-direct {v4, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 2170
-    const-string v7, "\u7248\u672c 270101.1\uff08289\uff09"
+    const-string v7, "\u7248\u672c 270101.2\uff08290\uff09"
 
     invoke-virtual {v4, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -2193,7 +2193,7 @@
 
     const-string v5, "\u81ea\u52a8\u505a\u300c\u505a\u4efb\u52a1\u5f97\u7ea2\u5305\u300d\u9875\u4e0a\u7684\u4efb\u52a1\u3002\u6539\u5b8c\u91cd\u542f\u95f2\u9c7c\u751f\u6548"
 
-    const/4 v6, 0x0
+    const/4 v6, 0x1
 
     invoke-direct {p0, v3, v4, v5, v6}, Lcom/xiaohuangyu/gamecoin/MainActivity;->rowSwitch(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/view/View;
 
@@ -2351,7 +2351,7 @@
 
     const-string v6, "\u6bcf\u5929\u9996\u6b21\u6253\u5f00\u95f2\u9c7c\u65f6\u81ea\u52a8\u7b7e\u5230\u4e00\u6b21"
 
-    const/4 v7, 0x0
+    const/4 v7, 0x1
 
     invoke-direct {p0, v4, v5, v6, v7}, Lcom/xiaohuangyu/gamecoin/MainActivity;->rowSwitch(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/view/View;
 
@@ -2698,7 +2698,7 @@
 
     const-string v5, "\u81ea\u52a8\u5b8c\u6210\u95f2\u9c7c\u5c0f\u6e38\u620f\u91cc\u7684\u6e38\u620f\u5e01\u4efb\u52a1\uff08\u7b7e\u5230 / \u901b\u4e00\u901b / \u73a91\u5173\u7b49\uff09"
 
-    const/4 v6, 0x0
+    const/4 v6, 0x1
 
     invoke-direct {p0, v3, v4, v5, v6}, Lcom/xiaohuangyu/gamecoin/MainActivity;->rowSwitch(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/view/View;
 
@@ -13347,7 +13347,7 @@
 
     move-result-object v1
 
-    const-string v2, "270101.1"
+    const-string v2, "270101.2"
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -14754,7 +14754,7 @@
 
     .line 2493
     :goto_10
-    const-string v11, "v270101.1(289)"
+    const-string v11, "v270101.2(290)"
 
     invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -15352,7 +15352,7 @@
 
     move-result-object v0
 
-    const-string v1, "270101.1"
+    const-string v1, "270101.2"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

@@ -3559,7 +3559,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "===== \u5c0f\u9ec4\u9c7c \u542f\u52a8\uff5c\u6a21\u5757 v270101.1(289)\uff5cAPI "
+    const-string v2, "===== \u5c0f\u9ec4\u9c7c \u542f\u52a8\uff5c\u6a21\u5757 v270101.2(290)\uff5cAPI "
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -9359,7 +9359,7 @@
     const-string v14, "\u5df2\u6fc0\u6d3b"
 
     .line 186
-    const-string v15, "v270101.1(289)"
+    const-string v15, "v270101.2(290)"
 
     .line 188
     invoke-interface/range {p0 .. p0}, Lio/github/libxposed/api/XposedInterface;->getApiVersion()I

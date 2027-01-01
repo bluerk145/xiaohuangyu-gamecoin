@@ -4,7 +4,7 @@
 
 - 包名：`com.xiaohuangyu.gamecoin`
 - 应用名：小黄鱼·游戏币
-- 版本：270101.1 (289)
+- 版本：270101.2 (290)
 - 作用域：`com.taobao.idlefish`（闲鱼）
 - 框架：libxposed API 102（LSPosed 2.x）
 
@@ -25,18 +25,20 @@
    - 擦亮 `f_polish`、神奇鱼塘 `f_pond_claim` / `f_forest_earn` / `f_forest_feed`
    - 闲鱼币自动前进 `f_coin_forward`、背包道具 `f_prop_use` / `f_wheel_use`、好物夺宝 `f_lottery_bet`、现金夺宝 `f_cash_duobao`、无视位置领奖 `f_claim_anyway`
    - 闲鱼会员 `f_member_task` / `f_member_exp`
-   - 保活/后台运行：`f_bg_run` / `f_bg_stay` / `f_fake_fg` / `f_keep_screen`（软件功能页的「任务运行」卡片已移除）
-4. **默认值**：上面保留的 9 个任务开关默认打开，`f_module_enabled` / `f_no_splash` 默认打开，其余默认关闭。
+   - 任务运行长亮 `f_keep_screen`（软件功能页的「任务运行」卡片已移除）
+   - 后台运行 `f_bg_run` / `f_bg_stay` / `f_fake_fg` 不再有界面开关，默认关闭；
+     若要退后台也继续跑，可在这三个键写进 `Android/media/com.taobao.idlefish/XHYG/shared_prefs/xiaohuangyu.xml` 后重开闲鱼（同时解锁小黄鱼的前台服务保活）。
+4. **默认值**：上面保留的 9 个任务开关默认打开，`f_module_enabled` / `f_no_splash` 默认打开，其余（含后台运行三键）默认关闭。
 5. **更新检查停用**：原版检查 gitee 上的小黄鱼更新，这里改为不联网，点检查更新只弹一句提示。
 6. **使用说明**：功能页顶部文案改成精简版范围说明。
 
 ## 安装
 
-1. 安装 `小黄鱼游戏币-v270101.1.apk`（需要已装 LSPosed）。
+1. 安装 `小黄鱼游戏币-v270101.2.apk`（需要已装 LSPosed）。
 2. LSPosed → 模块 → 启用「小黄鱼·游戏币」→ 作用域勾选 **闲鱼**。
 3. 打开一次本 App，授予「所有文件访问」权限（配置/日志写在 `Android/media/com.taobao.idlefish/XHYG/`）。
 4. 若同时装着原版小黄鱼：**只启用其中一个**，两个都开会对同一账号重复跑任务。
-5. 重开闲鱼，App 的「日志」页应看到 `===== 小黄鱼 启动｜模块 v270101.1(289)`。
+5. 重开闲鱼，App 的「日志」页应看到 `===== 小黄鱼 启动｜模块 v270101.2(290)`。
 
 > 本模块必须跑在闲鱼进程里（hook），不能脱离闲鱼单独运行。
 

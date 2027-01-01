@@ -238,9 +238,9 @@
 
 .field public static final LOG_SUFFIX:Ljava/lang/String; = ".log"
 
-.field public static final MODULE_VERSION_CODE:I = 0x121
+.field public static final MODULE_VERSION_CODE:I = 0x122
 
-.field public static final MODULE_VERSION_NAME:Ljava/lang/String; = "270101.1"
+.field public static final MODULE_VERSION_NAME:Ljava/lang/String; = "270101.2"
 
 .field public static final NAME:Ljava/lang/String; = "xiaohuangyu_prefs"
 
